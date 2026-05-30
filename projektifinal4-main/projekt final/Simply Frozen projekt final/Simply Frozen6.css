@@ -1,0 +1,77 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f2f2f2;
+    text-align:center;
+}
+
+header{
+    background:green;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    background:#eee;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    margin:10px;
+    text-decoration:none;
+    color:black;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:green;
+}
+
+h1{
+    color:green;
+    margin-top:30px;
+}
+
+h3{
+    color:#555;
+    margin-bottom:40px;
+}
+
+.cart-meal{
+    background:white;
+    width:320px;
+    margin:20px auto;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.cart-meal img{
+    width:260px;
+    border-radius:10px;
+}
+
+.cart-meal h2{
+    color:green;
+}
+
+.cart-meal p{
+    color:#333;
+}
+
+button{
+    background:green;
+    color:white;
+    border:none;
+    padding:15px 25px;
+    font-size:18px;
+    border-radius:10px;
+    margin:30px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:darkgreen;
+}
